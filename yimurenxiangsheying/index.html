@@ -1,0 +1,1141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>艺木人像摄影作品欣赏_自然光人像拍摄技巧_素人写真集</title>
+<meta name="description" content="艺木人像摄影作品欣赏专题，收录自然光人像、素人写真、亲子与情侣等艺木人像摄影作品，附拍摄技巧解读与作品点评，在线阅读与欣赏。">
+<meta name="keywords" content="艺木人像摄影作品欣赏,自然光人像摄影,素人写真,人像构图技巧,人像摄影作品集">
+<link rel="canonical" href="https://www.yimu-portrait.example/">
+<meta property="og:title" content="艺木人像摄影作品欣赏">
+<meta property="og:description" content="艺木人像摄影作品欣赏，专注自然光与东方审美的人像摄影作品集，附技巧解析与观片点评。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --primary:#1f6f6b;
+  --primary-dark:#134a47;
+  --primary-light:#e4f2f0;
+  --accent:#c9782f;
+  --accent-light:#fbeee1;
+  --ink:#1d2426;
+  --ink-soft:#4a5457;
+  --line:#dfe6e5;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(19,74,71,.08);
+  --shadow-lg:0 18px 48px rgba(19,74,71,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--primary);color:#fff}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1240px;margin:0 auto;
+  padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;
+  color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--primary-light);color:var(--primary-dark)}
+.nav a.active{background:var(--primary);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);
+  border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:11px;right:11px;height:2px;background:var(--primary-dark);
+  border-radius:2px;transition:transform .25s,opacity .2s;
+}
+.nav-toggle span:nth-child(1){top:12px}
+.nav-toggle span:nth-child(2){top:19px}
+.nav-toggle span:nth-child(3){top:26px}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f3b39 0%,#1f6f6b 48%,#2f8d86 100%);
+  color:#eaf6f4;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(255,196,120,.28),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1240px;margin:0 auto;
+  padding:clamp(2.6rem,7vw,5.5rem) 1.2rem clamp(2.4rem,6vw,4.5rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero-kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  padding:.35rem .9rem;border:1px solid rgba(234,246,244,.45);
+  border-radius:999px;margin-bottom:1.1rem;color:#bfe6e1;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.2rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;color:#fff;
+}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p.lead{
+  font-size:clamp(.98rem,1.6vw,1.12rem);color:#cfeae6;margin:0 0 1.6rem;max-width:34em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,120,47,.35)}
+.btn-primary:hover{background:#b86a24;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf6f4;border-color:rgba(234,246,244,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.hero-stats li{line-height:1.35}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#fff;font-weight:800}
+.hero-stats span{font-size:.8rem;color:#a9d3ce;letter-spacing:.05em}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow-lg);
+  border:6px solid rgba(255,255,255,.14);
+  aspect-ratio:4/5;object-fit:cover;width:100%;
+}
+.hero-tag{
+  position:absolute;bottom:-14px;left:16px;
+  background:#fff;color:var(--primary-dark);
+  padding:.5rem .95rem;border-radius:12px;font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow);
+}
+
+/* ===== Sections ===== */
+main{display:block}
+.section{
+  max-width:1240px;margin:0 auto;
+  padding:clamp(2.6rem,6vw,4.6rem) 1.2rem;
+}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.eyebrow{
+  color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.2em;
+  text-transform:uppercase;margin:0 0 .6rem;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,3.2vw,2.05rem);line-height:1.4;margin:0 0 .8rem;
+  font-weight:800;color:var(--primary-dark);
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+
+/* ===== About / intro grid ===== */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.intro-grid p{margin:0 0 1rem;color:var(--ink-soft)}
+.intro-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.intro-card h3{margin:0 0 .8rem;font-size:1.05rem;color:var(--primary-dark)}
+.intro-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.intro-list li{
+  display:flex;gap:.7rem;font-size:.92rem;color:var(--ink-soft);
+  padding:.6rem .8rem;background:var(--primary-light);border-radius:12px;
+}
+.intro-list li b{color:var(--primary-dark);white-space:nowrap}
+
+/* ===== Filter & search ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.search-wrap{position:relative;flex:1 1 260px;max-width:420px}
+.search-wrap input{
+  width:100%;padding:.68rem 1rem .68rem 2.4rem;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-size:.93rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{border-color:var(--primary);box-shadow:0 0 0 4px var(--primary-light);outline:none}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  font-size:1rem;color:var(--primary);pointer-events:none;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:500;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.result-hint{font-size:.85rem;color:var(--ink-soft);margin:0 0 1.1rem}
+.empty{
+  display:none;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== Gallery ===== */
+.gallery{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfdedb}
+.work-media{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--primary-light)}
+.work-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work-card:hover .work-media img{transform:scale(1.06)}
+.work-badge{
+  position:absolute;top:10px;left:10px;background:rgba(19,74,71,.86);color:#fff;
+  font-size:.74rem;padding:.24rem .65rem;border-radius:999px;letter-spacing:.05em;
+}
+.work-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work-body h3{margin:0;font-size:1.02rem;color:var(--primary-dark)}
+.work-meta{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.04em}
+.work-body p{margin:0;font-size:.89rem;color:var(--ink-soft);flex:1}
+.work-actions{display:flex;align-items:center;gap:.5rem;margin-top:.35rem}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;
+  background:var(--bg);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.34rem .72rem;border-radius:999px;font-size:.8rem;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.act:hover{background:var(--primary-light);color:var(--primary-dark);border-color:#bfdedb}
+.act:active{transform:scale(.96)}
+.act.liked{background:var(--accent-light);border-color:#e8c39a;color:#a85f18}
+.act.saved{background:var(--primary-light);border-color:#a9d3ce;color:var(--primary-dark)}
+.act .ico{font-size:.9rem;line-height:1}
+
+/* ===== Techniques ===== */
+.tech-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.tech-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);position:relative;overflow:hidden;
+  transition:transform .25s,box-shadow .25s;
+}
+.tech-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.tech-card::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--primary),var(--accent));
+}
+.tech-card h3{margin:0 0 .55rem;font-size:1.02rem;color:var(--primary-dark)}
+.tech-card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.tech-num{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent);
+  letter-spacing:.16em;margin-bottom:.4rem;
+}
+
+/* ===== Story / timeline ===== */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--primary-light),#c9e5e1);
+}
+.timeline li{position:relative;padding:0 0 1.6rem 2.4rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--primary);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem;color:var(--primary-dark)}
+.timeline span{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.timeline p{margin:.35rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== Comments ===== */
+.comment-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.comment-item{padding:.95rem 0;border-bottom:1px dashed var(--line)}
+.comment-item:last-child{border-bottom:0}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem}
+.avatar{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:var(--primary-light);color:var(--primary-dark);font-weight:700;font-size:.85rem;
+  flex:none;
+}
+.comment-head b{font-size:.9rem;color:var(--primary-dark)}
+.comment-head time{font-size:.76rem;color:#8b9694;margin-left:auto}
+.comment-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.comment-more{display:inline-block;margin-top:.9rem;font-size:.86rem;font-weight:600}
+.hidden-comments[hidden]{display:none}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;
+  padding:1rem 3rem 1rem 1.1rem;font-size:.96rem;font-weight:600;color:var(--primary-dark);
+  position:relative;
+}
+.faq-q::after{
+  content:"＋";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--accent);font-weight:700;transition:transform .25s;
+}
+.faq-q[aria-expanded="true"]::after{content:"－"}
+.faq-a{padding:0 1.1rem 1.05rem;font-size:.9rem;color:var(--ink-soft)}
+.faq-a[hidden]{display:none}
+
+/* ===== Contact / subscribe ===== */
+.cta-band{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+  color:#eaf6f4;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.8vw,1.7rem);color:#fff;line-height:1.4}
+.cta-band p{margin:0;font-size:.92rem;color:#bfe6e1}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 180px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.9rem;
+}
+.subscribe input::placeholder{color:#a9d3ce}
+.subscribe input:focus{outline:none;background:rgba(255,255,255,.2);border-color:#fff}
+.msg{margin:.7rem 0 0;font-size:.84rem;color:#ffd9a8;min-height:1.2em}
+
+/* ===== Footer ===== */
+.site-footer{background:#0e3331;color:#a9c9c5;margin-top:clamp(2rem,5vw,3.5rem)}
+.footer-inner{
+  max-width:1240px;margin:0 auto;padding:2.6rem 1.2rem 1.6rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.footer-inner h3{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.05em}
+.footer-inner p{font-size:.86rem;margin:0 0 .6rem;line-height:1.8}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.footer-links a{color:#a9c9c5;font-size:.86rem}
+.footer-links a:hover{color:#ffd9a8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);text-align:center;
+  padding:1.1rem 1.2rem;font-size:.8rem;color:#7ea8a4;
+}
+
+/* ===== Back to top + toast ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(19,74,71,.32);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--primary-dark)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,16px);
+  background:#123f3c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;z-index:200;opacity:0;visibility:hidden;
+  transition:opacity .28s,transform .28s,visibility .28s;
+  box-shadow:0 10px 28px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;text-align:left}
+  .hero-figure{max-width:420px}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);margin:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:380px}
+  .nav ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.1rem}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .intro-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr;gap:1.4rem}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+  .section{padding:2.2rem 1rem}
+  .header-inner{padding:.6rem 1rem}
+}
+@media (max-width:480px){
+  html{font-size:15px}
+  .hero-stats{gap:1.1rem}
+  .work-actions{flex-wrap:wrap}
+  .gallery{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="艺木人像摄影作品欣赏 首页">
+      <span class="logo-mark" aria-hidden="true">艺</span>艺木人像
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">品牌缘起</a></li>
+        <li><a href="#works" class="nav-link">作品欣赏</a></li>
+        <li><a href="#skills" class="nav-link">拍摄解析</a></li>
+        <li><a href="#story" class="nav-link">创作年表</a></li>
+        <li><a href="#voices" class="nav-link">观片点评</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+        <li><a href="#join" class="nav-link">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="hero-kicker">自然光 · 东方叙事 · 长期记录</span>
+        <h1 id="heroTitle">艺木人像摄影作品欣赏：<em>让每一张人像都有呼吸感</em></h1>
+        <p class="lead">
+          艺木人像摄影作品欣赏专题汇集了自然光人像、素人写真与家庭纪实的精选影像。
+          我们坚持以窗边光线、真实表情和克制构图讲述人与场景的关系，让被拍摄者在镜头前保持松弛，
+          也让观者在欣赏作品时读懂光线背后的情绪。以下每一组作品都附有拍摄手记与构图解读。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">开始欣赏作品</a>
+          <a class="btn btn-ghost" href="#skills">查看拍摄解析</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>260+</b><span>已发布作品</span></li>
+          <li><b>9年</b><span>人像拍摄实践</span></li>
+          <li><b>48场</b><span>线下观片会</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/yimuhero2026/900/1125" width="900" height="1125"
+             alt="艺木人像摄影作品欣赏精选：窗边自然光下的年轻女性侧脸人像，柔和阴影落在木墙上" loading="eager" decoding="async">
+        <figcaption class="hero-tag">本期封面 · 窗光系列《午后三点》</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="section-head">
+      <p class="eyebrow">品牌缘起</p>
+      <h2 id="aboutTitle">艺木人像摄影工作室的影像主张</h2>
+      <p>我们相信好的人像不靠夸张布光与过度修图，而是靠对光、对空间、对人的理解。艺木人像摄影作品欣赏栏目，正是把这些理解转化为可以被逐张细看的内容。</p>
+    </div>
+    <div class="intro-grid">
+      <div>
+        <p>
+          艺木人像起步于一间朝南的老房子，最初只是把午后的窗光借给邻居拍一组素人写真。
+          随着作品积累，团队逐渐形成三步工作方式：先看空间里的自然光走向，再让被拍摄者做熟悉的小动作，
+          最后才按下快门。因此画面中很少有刻意摆出的姿势，更多是交谈间隙里自然浮现的神态。
+        </p>
+        <p>
+          在艺木人像摄影作品欣赏的长篇内容中，我们保留了大量拍摄参数与现场判断的记录。
+          比如阴天拍摄人像时，如何用白墙反光补足面部；逆光时怎样控制发丝的轮廓亮度；
+          以及在老街、楼梯间、木格窗这些常见场景里，如何用构图把人从杂乱背景里托出来。
+          这些经验既是作品的一部分，也构成了栏目的阅读价值。
+        </p>
+        <p>
+          我们更愿意把艺木人像摄影作品欣赏看作一份长期观察档案。每位被拍摄者在一年、三年、五年的复访中都留下影像，
+          容貌、衣着、生活环境都会变化，而光线与情绪的连续性让人能够看出时间的痕迹。
+          这也是我们坚持自然光、少修饰、多记录的原因。
+        </p>
+      </div>
+      <aside class="intro-card" aria-label="艺木人像摄影特色要点">
+        <h3>四项稳定输出的拍摄原则</h3>
+        <ul class="intro-list">
+          <li><b>只用自然光</b><span>窗光、天光与反光板构成全部照明，肤色过渡更耐看。</span></li>
+          <li><b>先聊天再拍摄</b><span>用十分钟对话换一次真实的看镜头，避免僵硬表情。</span></li>
+          <li><b>构图做减法</b><span>删掉抢夺注意力的杂物，让主角轮廓完整、视线清楚。</span></li>
+          <li><b>保留呼吸空间</b><span>不过度锐化与磨皮，让皮肤纹理与环境气息同时存在。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="works" aria-labelledby="worksTitle">
+    <div class="section-head">
+      <p class="eyebrow">作品欣赏</p>
+      <h2 id="worksTitle">艺木人像摄影作品欣赏 · 精选画册</h2>
+      <p>按主题筛选或直接搜索作品名称，可以快速找到你想看的系列。每张作品都标注了光线类型与场景，便于对照学习。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-wrap">
+        <label for="workSearch" class="skip">搜索作品</label>
+        <input type="search" id="workSearch" placeholder="搜索作品名、场景或光线类型，如：窗光、老街" autocomplete="off">
+      </div>
+      <div class="chips" role="group" aria-label="作品主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="自然光" aria-pressed="false">自然光</button>
+        <button class="chip" data-filter="素人写真" aria-pressed="false">素人写真</button>
+        <button class="chip" data-filter="亲子" aria-pressed="false">亲子</button>
+        <button class="chip" data-filter="情侣" aria-pressed="false">情侣</button>
+        <button class="chip" data-filter="城市" aria-pressed="false">城市</button>
+      </div>
+    </div>
+    <p class="result-hint" id="resultHint" role="status" aria-live="polite">当前显示 8 组作品。</p>
+
+    <div class="gallery" id="gallery">
+      <article class="work-card" data-tags="自然光 窗光 素人写真" data-keywords="午后三点 窗光 素人写真 自然光">
+        <div class="work-media">
+          <img src="https://picsum.photos/seed/yimu01/800/600" width="800" height="600" loading="lazy"
+               alt="艺木人像摄影作品欣赏之窗光系列：女生坐在木窗旁，侧光勾勒鼻梁与手指轮廓">
+          <span class="work-badge">窗光系列</span>
+        </div>
+        <div class="work-body">
+          <span class="work-meta">自然光 · 木格窗 · 午后</span>
+          <h3>《午后三点》</h3>
+          <p>侧窗光从画面右上方落入，脸部受光面与阴影面形成约一比二的柔和过渡。拍摄时用白板将阴影面提亮半档，保留了眼窝处的细微层次。</p>
+          <div class="work-actions">
+            <button class="act like-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="count">128</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+            <button class="act copy-btn" type="button"><span class="ico" aria-hidden="true">⧉</span><span>复制</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card" data-tags="自然光 城市 素人写真" data-keywords="老街 巷口 城市 素人写真 逆光">
+        <div class="work-media">
+          <img src="https://picsum.photos/seed/yimu02/800/600" width="800" height="600" loading="lazy"
+               alt="艺木人像摄影作品欣赏之老街系列：女生站在巷口逆光中，发丝被夕阳勾出金色轮廓">
+          <span class="work-badge">老街系列</span>
+        </div>
+        <div class="work-body">
+          <span class="work-meta">逆光 · 老街巷口 · 黄昏</span>
+          <h3>《巷口的风》</h3>
+          <p>傍晚六点，太阳角度降低，逆光给发丝镶出亮边。拍摄以墙体阴影压暗背景，让人物成为画面唯一亮点，快门速度留住了被风吹起的衣角。</p>
+          <div class="work-actions">
+            <button class="act like-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="count">96</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+            <button class="act copy-btn" type="button"><span class="ico" aria-hidden="true">⧉</span><span>复制</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card" data-tags="亲子 自然光" data-keywords="亲子 家庭 自然光 居家 拍摄">
+        <div class="work-media">
+          <img src="https://picsum.photos/seed/yimu03/800/600" width="800" height="600" loading="lazy"
+               alt="艺木人像摄影作品欣赏之亲子系列：母亲抱着孩子在客厅窗边低头微笑，光线柔和">
+          <span class="work-badge">亲子系列</span>
+        </div>
+        <div class="work-body">
+          <span class="work-meta">自然光 · 居家客厅 · 上午</span>
+          <h3>《抱着你的十分钟》</h3>
+          <p>把孩子放在母亲怀里，只交代一件事：讲一件今天发生的小事。拍摄从交谈的第三分钟开始，眼神与手臂力度都自然下来，画面几乎没有摆拍痕迹。</p>
+          <div class="work-actions">
+            <button class="act like-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="count">154</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+            <button class="act copy-btn" type="button"><span class="ico" aria-hidden="true">⧉</span><span>复制</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card" data-tags="情侣 自然光 城市" data-keywords="情侣 街道 散步 自然光 城市 纪实">
+        <div class="work-media">
+          <img src="https://picsum.photos/seed/yimu04/800/600" width="800" height="600" loading="lazy"
+               alt="艺木人像摄影作品欣赏之情侣系列：一对年轻人在街道人行道上并肩行走并回头相视">
+          <span class="work-badge">情侣系列</span>
+        </div>
+        <div class="work-body">
+          <span class="work-meta">顺光 · 城市街道 · 阴天</span>
+          <h3>《往前走，别看我》</h3>
+          <p>阴天的漫射光最不容易出错。我们让两人沿人行道正常行走，在说笑最放松的瞬间喊他们回头，构图用斑马线斜线引导视线，形成前后呼应。</p>
+          <div class="work-actions">
+            <button class="act like-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="count">87</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+            <button class="act copy-btn" type="button"><span class="ico" aria-hidden="true">⧉</span><span>复制</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card" data-tags="素人写真 自然光" data-keywords="素人写真 楼梯间 侧影 自然光 拍摄技巧">
+        <div class="work-media">
+          <img src="https://picsum.photos/seed/yimu05/800/600" width="800" height="600" loading="lazy"
+               alt="艺木人像摄影作品欣赏之楼梯间系列：素人女性倚在楼梯扶手旁侧身回望，背景虚化">
+          <span class="work-badge">室内系列</span>
+        </div>
+        <div class="work-body">
+          <span class="work-meta">侧光 · 旧楼楼梯间 · 下午</span>
+          <h3>《十八级台阶》</h3>
+          <p>楼梯间的竖向线条容易让画面紧张，于是改用中焦段并稍微俯拍，让栏杆成为前景引导线。被拍摄者只需倚着扶手，肩膀放松即可。</p>
+          <div class="work-actions">
+            <button class="act like-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="count">72</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+            <button class="act copy-btn" type="button"><span class="ico" aria-hidden="true">⧉</span><span>复制</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card" data-tags="城市 自然光" data-keywords="城市 天台 日落 剪影 自然光 城市写真">
+        <div class="work-media">
+          <img src="https://picsum.photos/seed/yimu06/800/600" width="800" height="600" loading="lazy"
+               alt="艺木人像摄影作品欣赏之天台系列：人物站在城市天台边缘，日落光线在天空铺开">
+          <span class="work-badge">天台系列</span>
+        </div>
+        <div class="work-body">
+          <span class="work-meta">剪影 · 城市天台 · 日落</span>
+          <h3>《天台与天际线》</h3>
+          <p>日落前二十分钟是对比最强的时候。选择把人物放到画面右侧三分之一，留出大面积天空，让城市天际线成为第二主角，情绪比构图更重要。</p>
+          <div class="work-actions">
+            <button class="act like-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="count">65</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+            <button class="act copy-btn" type="button"><span class="ico" aria-hidden="true">⧉</span><span>复制</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card" data-tags="素人写真 自然光" data-keywords="素人写真 书店 玻璃门 自然光 环境人像">
+        <div class="work-media">
+          <img src="https://picsum.photos/seed/yimu07/800/600" width="800" height="600" loading="lazy"
+               alt="艺木人像摄影作品欣赏之书店系列：女生在书店玻璃门旁低头翻书，门前光线均匀">
+          <span class="work-badge">室内系列</span>
+        </div>
+        <div class="work-body">
+          <span class="work-meta">散射光 · 书店门前 · 阴雨</span>
+          <h3>《书页与玻璃》</h3>
+          <p>雨天把街道的杂光变成均匀的柔光箱。让书页稍微反光，形成眼睛附近的亮点，构图用门框做自然边框，人物的注意力因此被稳稳锁住。</p>
+          <div class="work-actions">
+            <button class="act like-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="count">59</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+            <button class="act copy-btn" type="button"><span class="ico" aria-hidden="true">⧉</span><span>复制</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card" data-tags="亲子 情侣 城市" data-keywords="亲子 情侣 公园 草地 自然光 边走边拍">
+        <div class="work-media">
+          <img src="https://picsum.photos/seed/yimu08/800/600" width="800" height="600" loading="lazy"
+               alt="艺木人像摄影作品欣赏之公园系列：一家三口在草地上奔跑，逆着午后阳光">
+          <span class="work-badge">户外系列</span>
+        </div>
+        <div class="work-body">
+          <span class="work-meta">逆光 · 城市公园 · 午后</span>
+          <h3>《跑起来才像家》</h3>
+          <p>动态画面比静态摆拍更容易出现真实表情。我们让一家人朝镜头方向跑二十米，用连续拍摄挑出步幅最舒展的一张，背景树木自然虚化为绿色晕影。</p>
+          <div class="work-actions">
+            <button class="act like-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span><span class="count">111</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+            <button class="act copy-btn" type="button"><span class="ico" aria-hidden="true">⧉</span><span>复制</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyState">没有找到匹配的艺木人像摄影作品，请更换关键词或选择其他主题筛选。</p>
+  </section>
+
+  <section class="section" id="skills" aria-labelledby="skillsTitle">
+    <div class="section-head">
+      <p class="eyebrow">拍摄解析</p>
+      <h2 id="skillsTitle">从作品反推：六条可复用的人像拍摄方法</h2>
+      <p>艺木人像摄影作品欣赏不只是看图，更希望把每张照片背后的判断说清楚。以下六条方法来自长期拍摄笔记，适合在自然光条件下直接尝试。</p>
+    </div>
+    <div class="tech-grid">
+      <article class="tech-card">
+        <span class="tech-num">01</span>
+        <h3>先找光，再找人</h3>
+        <p>进入任何空间，先绕场一周观察光线落点。靠窗、门口、天井通常是最安全的位置，把被拍摄者放到光里，比后期提亮更自然地保留肤色过渡。</p>
+      </article>
+      <article class="tech-card">
+        <span class="tech-num">02</span>
+        <h3>让手有事可做</h3>
+        <p>手部僵硬会立刻破坏表情。可以递一杯水、一本书或一件外套，让手指有自然的支撑点，画面重心也会随之稳定下来。</p>
+      </article>
+      <article class="tech-card">
+        <span class="tech-num">03</span>
+        <h3>用白墙当反光板</h3>
+        <p>室内没有反光板时，让被拍摄者靠近浅色墙面，阴影面会自动收到柔和补光。拍摄时降低半档曝光，高光纹理更完整。</p>
+      </article>
+      <article class="tech-card">
+        <span class="tech-num">04</span>
+        <h3>背景只留两个信息</h3>
+        <p>环境人像不必装进所有细节。人物轮廓之外保留两处背景信息即可，例如一扇窗和一把椅子，观看者的注意力才不会分散。</p>
+      </article>
+      <article class="tech-card">
+        <span class="tech-num">05</span>
+        <h3>逆光先保轮廓</h3>
+        <p>逆光人像要优先保证发丝与肩线不过曝，人脸允许留一点阴影。只要眼睛处有反光，阴影反而会带来更真实的空间感。</p>
+      </article>
+      <article class="tech-card">
+        <span class="tech-num">06</span>
+        <h3>节奏比数量重要</h3>
+        <p>一组满意的作品通常来自三十到五十张的稳定拍摄。先拍环境、再拍半身、最后拍特写，节奏放缓后表情会自然积累。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="story" aria-labelledby="storyTitle">
+    <div class="section-head">
+      <p class="eyebrow">创作年表</p>
+      <h2 id="storyTitle">艺木人像的九年记录</h2>
+      <p>从第一组窗光素人写真开始，到如今持续更新的作品档案，这条时间线记录了我们对自然光人像的探索过程。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span>2017</span>
+        <h3>第一组窗光素人写真</h3>
+        <p>在三楼的朝南房间完成拍摄，使用单一窗光与白纸板补光，第一次确认自然光人像可以稳定复现。</p>
+      </li>
+      <li>
+        <span>2019</span>
+        <h3>探索老街与巷口的逆光</h3>
+        <p>开始系统记录城市街区的午后光线，形成逆光人像的基本处理流程，也确定了不删减皮肤纹理的做法。</p>
+      </li>
+      <li>
+        <span>2021</span>
+        <h3>启动家庭纪实的长期复访</h3>
+        <p>用同一批家庭做一年一次的复访拍摄，亲子与家庭系列由此生长出来，画面更强调生活痕迹而不是修饰。</p>
+      </li>
+      <li>
+        <span>2023</span>
+        <h3>开设线下观片会</h3>
+        <p>每月一次的小型观片活动，把作品欣赏与现场复盘结合，参与者在讨论中学会判断光线与构图取舍。</p>
+      </li>
+      <li>
+        <span>2025</span>
+        <h3>作品档案数字化整理</h3>
+        <p>全套作品完成元数据标注，按光线类型、场景与主题建立检索体系，方便观者对照学习。</p>
+      </li>
+      <li>
+        <span>2026</span>
+        <h3>持续开放的作品征集</h3>
+        <p>面向普通拍摄者征集自然光人像作品，入选作品将进入艺木人像摄影作品欣赏的更新序列。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="section-head">
+      <p class="eyebrow">观片点评</p>
+      <h2 id="voicesTitle">看过艺木人像摄影作品欣赏之后，他们说</h2>
+      <p>以下点评来自观片会参与者与来信读者，围绕光线处理、表情捕捉与整体氛围展开。</p>
+    </div>
+    <div class="comment-box">
+      <article class="comment-item">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">林</span>
+          <b>林知秋</b>
+          <time datetime="2026-11-18">2026-11-18</time>
+        </div>
+        <p>最喜欢《午后三点》。以前拍人像总想着把脸照亮，看了解析才明白阴影面也有存在的意义，回去照着拍果然柔和很多。</p>
+      </article>
+      <article class="comment-item">
+        <div class="comment-head">
+          <span class="avatar" aria-hidden="true">周</span>
+          <b>周慕白</b>
+          <time datetime="2026-11-09">2026-11-09</time>
+        </div>
+        <p>老街系列的逆光处理很克制，没有把人物硬拉亮成白面孔，发丝轮廓和墙面的层次都保留住了，这才是自然光人像该有的样子。</p>
+      </article>
+      <div class="hidden-comments" id="moreComments" hidden>
+        <article class="comment-item">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <b>苏宛</b>
+            <time datetime="2026-10-27">2026-10-27</time>
+          </div>
+          <p>亲子系列里那种放松感最难复制。讲解里说先聊十分钟再按快门，我试过之后，小朋友真的会忘记镜头在哪。</p>
+        </article>
+        <article class="comment-item">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <b>陈亦安</b>
+            <time datetime="2026-10-15">2026-10-15</time>
+          </div>
+          <p>很喜欢楼梯间那张的竖线处理。构图解析写得很实在，看完再去翻自己的照片，能立刻找到问题出在哪一步。</p>
+        </article>
+        <article class="comment-item">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">何</span>
+            <b>何听雨</b>
+            <time datetime="2026-09-30">2026-09-30</time>
+          </div>
+          <p>作为被拍摄的普通人，最打动我的是作品不追求完美皮肤，而是留下当时的状态。这种欣赏方式让人放松。</p>
+        </article>
+      </div>
+      <button class="comment-more" id="commentMore" type="button" aria-expanded="false">展开另外 3 条点评</button>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <p class="eyebrow">常见问答</p>
+      <h2 id="faqTitle">关于艺木人像摄影作品欣赏的常见问题</h2>
+      <p>整理自读者来信与拍摄咨询中反复出现的问题，涉及观看方式、拍摄条件与合作流程。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">艺木人像摄影作品欣赏中的作品可以离线阅读吗？</button>
+        <div class="faq-a" hidden>可以。页面在首次打开后会缓存图片与文本，进入稳定网络环境之外仍可查看已加载的内容。建议在阅读前连接一次网络，完成缓存后再离线浏览，以保证图片清晰度。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">拍摄自然光人像需要准备专门的灯具吗？</button>
+        <div class="faq-a" hidden>不需要。艺木人像的绝大多数作品只依赖窗光、天光和白墙反光。阴天是天然的大柔光箱，午后侧窗光则适合塑形。若光线不足，优先调整拍摄位置，而不是增加灯具。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">没有拍摄经验的人也能进入素人写真？</button>
+        <div class="faq-a" hidden>可以。我们更看重自然状态而不是镜头经验。开拍前会有十分钟以上的聊天，帮助被拍摄者熟悉场地与节奏。多数人在二十分钟内就能进入放松状态，拍摄动作也会给出简单可执行的指令。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">作品中的光线参数是否真实可用？</button>
+        <div class="faq-a" hidden>每篇拍摄手记都记录了当天的光线方向、时间与大致曝光策略，参数会因相机与场景不同而有差异。建议把重点放在判断光线的思路，再根据自己的器材微调。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何把自己的作品加入艺木人像摄影作品欣赏？</button>
+        <div class="faq-a" hidden>通过页面底部的订阅入口留下联系方式，并注明作品主题与拍摄环境。我们会在两周内完成初选，入选作品将附上文字解读后发布。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="cta-band">
+      <div>
+        <h2 id="joinTitle">订阅每期艺木人像摄影作品欣赏更新</h2>
+        <p>我们会把最新入选的自然光人像、素人写真与观片会记录整理成邮件摘要，每月一封，内容以作品与拍摄解析为主，不发送无关推送。</p>
+      </div>
+      <div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <label for="emailInput" class="skip">邮箱地址</label>
+          <input type="email" id="emailInput" name="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="msg" id="subscribeMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>艺木人像</h3>
+      <p>艺木人像摄影作品欣赏专题，长期记录自然光人像、素人写真与家庭纪实的影像实践。所有作品均附拍摄手记，欢迎对照学习与交流。</p>
+      <p>办公与观片场地：城市老街区文化空间三层，现场需提前预约。</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <ul class="footer-links">
+        <li><a href="#about">品牌缘起</a></li>
+        <li><a href="#works">作品欣赏</a></li>
+        <li><a href="#skills">拍摄解析</a></li>
+        <li><a href="#story">创作年表</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>交流与合作</h3>
+      <ul class="footer-links">
+        <li><a href="#voices">观片点评</a></li>
+        <li><a href="#join">订阅更新</a></li>
+        <li><a href="#works">作品征集</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 艺木人像 · 艺木人像摄影作品欣赏专题 · 内容持续更新于 2026 年 12 月
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yimu-portrait.example/#website",
+      "name":"艺木人像摄影作品欣赏",
+      "url":"https://www.yimu-portrait.example/",
+      "inLanguage":"zh-CN",
+      "description":"艺木人像摄影作品欣赏专题，收录自然光人像、素人写真与家庭纪实的精选作品及拍摄解析。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yimu-portrait.example/#org",
+      "name":"艺木人像",
+      "url":"https://www.yimu-portrait.example/",
+      "description":"专注自然光与东方审美的人像摄影工作室，长期记录素人写真与家庭影像。",
+      "areaServed":"CN"
+    },
+    {
+      "@type":"CollectionPage",
+      "name":"艺木人像摄影作品欣赏",
+      "url":"https://www.yimu-portrait.example/",
+      "isPartOf":{"@id":"https://www.yimu-portrait.example/#website"},
+      "about":["自然光人像摄影","素人写真","人像构图技巧"],
+      "dateModified":"2026-12-03"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  function closeNav(){
+    primaryNav.classList.remove('open');
+    navToggle.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+    navToggle.setAttribute('aria-label','展开导航菜单');
+  }
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      closeNav();
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeNav();
+  });
+
+  /* ---------- Active nav link on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Gallery filter + search ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var resultHint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchSearch = !q || text.indexOf(q) !== -1 || kw.indexOf(q) !== -1;
+      var show = matchFilter && matchSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultHint.textContent = '当前显示 ' + visible + ' 组作品。';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- Like / Save / Copy ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已喜欢这幅作品，感谢支持');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      var label = btn.querySelector('.label');
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        label.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        label.textContent = '已收藏';
+        showToast('已加入你的作品收藏');
+      }
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.work-card');
+      var title = card ? card.querySelector('h3').textContent.replace(/[《》]/g,'') : '';
+      var link = window.location.href.split('#')[0] + '#works';
+      var copied = false;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制作品「' + title + '」的链接');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+        copied = true;
+      }
+      if(!copied){
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('已复制作品「' + title + '」的链接'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---------- Comments expand ---------- */
+  var commentMore = document.getElementById('commentMore');
+  var moreComments = document.getElementById('moreComments');
+  commentMore.addEventListener('click', function(){
+    var expanded = commentMore.getAttribute('aria-expanded') === 'true';
+    if(expanded){
+      moreComments.hidden = true;
+      commentMore.setAttribute('aria-expanded','false');
+      commentMore.textContent = '展开另外 3 条点评';
+    }else{
+      moreComments.hidden = false;
+      commentMore.setAttribute('aria-expanded','true');
+      commentMore.textContent = '收起点评';
+    }
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var answer = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(answer){ answer.hidden = expanded; }
+    });
+  });
+
+  /* ---------- Subscribe ---------- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var subscribeMsg = document.getElementById('subscribeMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (emailInput.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subscribeMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com。';
+      emailInput.focus();
+      return;
+    }
+    subscribeMsg.textContent = '订阅成功，下一期作品欣赏更新会发送到 ' + val;
+    emailInput.value = '';
+    showToast('订阅成功，感谢关注艺木人像');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      toTop.classList.toggle('show', window.scrollY > 520);
+      ticking = false;
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
